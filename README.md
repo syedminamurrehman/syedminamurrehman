@@ -1,39 +1,64 @@
-Hi there,
-I am ```Syed Minam Ur Rehman``` <br/>
-Motivated and aspiring web developer with a foundational
- understanding of HTML, CSS, JavaScript, and TypeScript. Familiar with
- modern frameworks like Next.js and Tailwind CSS for building
- responsive, clean, and functional user interfaces. Basic knowledge of
- programming languages like Python and C++ enhances problem-solving
- abilities and logic development. Eager to grow and apply my skills in
- real-world projects, learn from industry professionals, and contribute to
- creating impactful web experiences.<br/>
- 
-Feel free to explore my portfolio to learn more about my work and how to get in touch with me.
+<div align="center">
+
+# Syed Minam Ur Rehman
+
+**Frontend Developer · Founder, ZEX Software**
+
+Karachi, Pakistan · Available for freelance and remote work
+
+[Portfolio](https://smrehman.vercel.app) · [LinkedIn](https://www.linkedin.com/in/syedminamurrehman) · [Email](mailto:syedminamurrehman@gmail.com)
+
+</div>
+
+---
+
+I build fast, accessible, production-ready web applications with Next.js, React and TypeScript. I have been freelancing since 2022 and founded ZEX Software in 2025. My work spans booking, education, public transport and medical decision support.
+
+## Experience
+
+**Founder** · ZEX Software · *Jan 2025 – Present*<br>
+Founded a software development company delivering web solutions and applications.
+
+**Frontend Developer** · Freelance, remote · *Oct 2022 – Present*<br>
+Building responsive web applications and landing pages with Next.js, React, TypeScript and Tailwind CSS.
+
+## Selected work
+
+| Project | Summary | Stack |
+| --- | --- | --- |
+| **PAKDOCAI** | AI-powered medical decision support designed to reduce prescribing errors | Flutter, Dart, Python |
+| **EpicDrive** | Full-featured car rental booking platform | Next.js, TypeScript, Tailwind CSS, Supabase |
+| **Noor-e-Quran** | Quran reading and learning platform in Arabic and English | Next.js, TypeScript, Tailwind CSS, Supabase |
+| **RahGuzar** | Public transport guide for Karachi | Next.js, TypeScript, Tailwind CSS, Framer Motion |
+| **Govt of Pakistan** | Unofficial Government of Pakistan website | Next.js, TypeScript, Tailwind CSS, Framer Motion |
+
+[View all projects →](https://smrehman.vercel.app/projects)
+
+## Technical stack
+
+| Area | Technologies |
+| --- | --- |
+| **Frontend** | TypeScript, JavaScript, React, Next.js, Tailwind CSS, Framer Motion, HTML, CSS |
+| **Backend** | Node.js, Supabase |
+| **Mobile** | Flutter, Dart |
+| **Languages** | Python, C++ |
+| **Tooling** | Git, GitHub, Vercel, Figma, VS Code |
+| **AI-assisted development** | Claude Code, Cursor, GitHub Copilot, Google AI Studio, Hugging Face |
+
 ## Education
-I began my formal education in 2011 when I was admitted to Programmer School in class Nursery. This foundation laid the groundwork for my academic development and sparked my interest in technology and programming. I progressed through the school, culminating in my completion of matriculation in March 2024.  I have been enhancing my knowledge and skills by studying at the Presidential Initiative for Artificial Intelligence and Computing (PIAIC) since July 2023. At PIAIC, I am focused on Generative Applied Engineering, which is helping me deepen my understanding of AI and related technologies.<br/>
-## Skills
-- TypeScript
-- HTML
-- JavaScript
-- CSS (Cascading Style Sheets)
-- Tailwind CSS
-- Next.js
-- React.js
-- C++
-- Supabase
-- Python
-- Node.js
 
-  
-## Contact
-You can reach me through:
-<ul>
-  <li>Email:<a href="mailto:minamrahman727@gmail.com" class="text-gray-700">minamrahman727@gmail.com</a></li>
-  <li>Instagram: <a href="www.instagram.com/syedminamurrehman" class="text-gray-700">سید منعام الرحمٰن</a></li>
-   <li>Github: <a href="www.github.com/syedminamurrehman" class="text-gray-700">syedminamurrehman</a></li>
-   <li>LinkedIn: <a href="https://www.linkedin.com/in/syedminamurrehman/" class="text-gray-700">Syed Minam Ur Rehman</a></li>
-    <li>WhatsApp: <a href="https://wa.me/+923369289269" class="text-gray-700">Syed Minam Ur Rehman</a></li>
+- **BS Computer Science** · Hamdard University Karachi · *2026 – Present*
+- **Certification in Agentic AI Engineering** · PIAIC · *2023 – 2025*
+- **Intermediate in Computer Science** · Board of Intermediate Education Karachi · *2024 – 2026*
 
-</ul>
+## Community
 
+Member of **Google Developer Group (GDG) Kolachi** since December 2025.
+
+---
+
+<div align="center">
+
+**Have a project in mind?** [Get in touch](https://smrehman.vercel.app/contact)
+
+</div>
