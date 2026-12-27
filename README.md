@@ -50,6 +50,7 @@ Building responsive web applications and landing pages with Next.js, React, Type
 - **BS Computer Science** · Hamdard University Karachi · *2026 – Present*
 - **Certification in Agentic AI Engineering** · PIAIC · *2023 – 2025*
 - **Intermediate in Computer Science** · Board of Intermediate Education Karachi · *2024 – 2026*
+- **Marticulation in Science** · Board of Secondary Education Karachi · *2022 – 2024*
 
 ## Community
 
