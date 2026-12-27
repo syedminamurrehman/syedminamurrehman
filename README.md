@@ -54,7 +54,7 @@ Building responsive web applications and landing pages with Next.js, React, Type
 
 ## Community
 
-Member of **Google Developer Group (GDG) Kolachi** since December 2025.
+Member of **Google Developer Group (GDG) Kolachi** & **Google Developer Group (GDG) Live Pakistan** since December 2025.
 
 ---
 
