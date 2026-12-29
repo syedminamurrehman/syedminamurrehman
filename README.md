@@ -1,236 +1,213 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:09090b,50:18181b,100:27272a&text=MINAM&fontColor=ffffff&fontSize=75&fontAlignY=42&desc=CRAFTING%20DIGITAL%20EXPERIENCES&descAlignY=62&descSize=15&animation=fadeIn" width="100%" />
-
-# SYED MINAM UR REHMAN
-
-### Frontend Engineer · Creative Developer · Founder
-
-**Engineering interfaces. Crafting experiences. Building products.**
-
-Karachi, Pakistan · Working Worldwide
-
-[Website](https://smrehman.vercel.app) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/syedminamurrehman) &nbsp;·&nbsp; [Email](mailto:syedminamurrehman@gmail.com)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=220&section=header&text=SYED%20MINAM&fontSize=65&fontColor=FFFFFF&fontAlignY=42&desc=FRONTEND%20ENGINEER%20%2F%20FOUNDER&descSize=13&descColor=8B949E&descAlignY=63&animation=fadeIn" width="100%" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=A1A1AA&center=true&vCenter=true&width=600&lines=Building+pixel-perfect+interfaces.;Turning+complexity+into+simplicity.;Engineering+the+web%2C+one+experience+at+a+time." alt="Typing introduction" />
+<pre>
+$ whoami
+syed-minam-ur-rehman
+
+$ cat /etc/identity
+Frontend Engineer | Creative Developer | Entrepreneur
+
+$ location
+Karachi, Pakistan
+</pre>
+
+[PORTFOLIO](https://smrehman.vercel.app) &nbsp; / &nbsp; [LINKEDIN](https://www.linkedin.com/in/syedminamurrehman) &nbsp; / &nbsp; [EMAIL](mailto:syedminamurrehman@gmail.com)
 
 </div>
 
 ---
 
-## 01 / THE DEVELOPER
+```text
+01  /  INTRODUCTION
+```
 
-I'm a frontend engineer and entrepreneur passionate about the intersection of **design, engineering and technology**.
+# Engineering the interface between people and technology.
 
-My approach to development goes beyond making things look good. I care about how an interface feels, how efficiently it performs, how intuitively people interact with it, and how well the underlying code scales.
+I'm **Syed Minam Ur Rehman**, a frontend developer and entrepreneur focused on building modern digital experiences.
 
-I specialize in building modern web experiences with React, Next.js and TypeScript, combining thoughtful UI architecture with refined visual execution.
+I work at the intersection of frontend engineering, interface design and product development. My approach combines technical precision with an appreciation for visual detail — creating applications that are not only functional, but intuitive, responsive and thoughtfully engineered.
 
-Currently, I'm pursuing Computer Science at Hamdard University while leading **ZEX Software**, where I work on turning ideas into functional digital products.
+My primary ecosystem revolves around **React, Next.js and TypeScript**. I enjoy translating complex requirements into clean interfaces, developing reusable component architectures and building products that solve real problems.
 
-> Great interfaces don't happen by accident. They're engineered through thousands of deliberate decisions.
+Currently, I'm pursuing a Bachelor's degree in Computer Science at Hamdard University Karachi and building my software venture, **ZEX Software**.
 
----
-
-## 02 / WHAT I DO
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### Interface Engineering
-
-- Responsive web architecture
-- Component-driven development
-- Advanced CSS & layout systems
-- Interactive UI development
-- Design systems
-- Accessibility & usability
-
-</td>
-<td width="50%" valign="top">
-
-### Frontend Architecture
-
-- React & Next.js applications
-- TypeScript development
-- State & data management
-- API integration
-- Performance optimization
-- Scalable project structures
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Visual Development
-
-- Modern UI/UX implementation
-- Motion & micro-interactions
-- Smooth transitions
-- Typography & visual hierarchy
-- Pixel-conscious development
-- Responsive design systems
-
-</td>
-<td width="50%" valign="top">
-
-### Product Development
-
-- Full-stack web applications
-- SaaS product interfaces
-- Database integration
-- AI-powered applications
-- MVP development
-- Deployment & optimization
-
-</td>
-</tr>
-</table>
+```typescript
+const minam = {
+  role: ["Frontend Developer", "Founder"],
+  company: "ZEX Software",
+  location: "Karachi, Pakistan",
+  experience: "Freelancing since 2022",
+  focus: [
+    "Frontend Engineering",
+    "Modern Web Architecture",
+    "Product Development",
+    "Agentic AI Engineering"
+  ],
+  philosophy: "Precision in every interaction."
+};
+```
 
 ---
 
-## 03 / TECHNOLOGY ECOSYSTEM
+```text
+02  /  ENGINEERING PRINCIPLES
+```
 
-### Core Technologies
+# How I approach development.
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,framer&perline=8" />
-</p>
-
-### Backend & Infrastructure
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,supabase,postgres,vercel,git,github&perline=8" />
-</p>
-
-### Mobile & Programming
-
-<p>
-<img src="https://skillicons.dev/icons?i=flutter,dart,python,cpp&perline=8" />
-</p>
-
-### Development Environment
-
-<p>
-<img src="https://skillicons.dev/icons?i=vscode,figma,linux&perline=8" />
-</p>
-
-**AI-assisted engineering:** Claude Code · GitHub Copilot · Cursor · Google AI Studio · Hugging Face
+| Principle | Approach |
+|:--|:--|
+| **Architecture** | Build reusable, maintainable and scalable component systems. |
+| **Performance** | Prioritize efficient rendering, optimized assets and fast experiences. |
+| **User Experience** | Make interfaces intuitive, accessible and consistent. |
+| **Visual Precision** | Pay attention to typography, spacing, hierarchy and interaction details. |
+| **Maintainability** | Write readable code with clear separation of responsibilities. |
+| **Product Thinking** | Understand the problem before engineering the solution. |
 
 ---
 
-## 04 / SELECTED WORK
+```text
+03  /  TECHNICAL ARSENAL
+```
 
-A selection of products and applications I've worked on across different industries.
+# Technologies & tools.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+My development ecosystem is built around modern frontend technologies, complemented by backend integration, mobile development and AI-assisted engineering.
 
-<h3>01. PAKDOCAI</h3>
+**01 — Frontend Engineering**
 
-<img src="https://placehold.co/600x300/111827/FFFFFF?text=PAKDOCAI" width="100%" />
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,framer&theme=dark" />
+</p>
 
-AI-powered medical decision support designed to help identify prescription-related risks and reduce prescribing errors.
+**02 — Backend & Data**
 
-`Flutter` `Dart` `Python`
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,supabase,postgres&theme=dark" />
+</p>
 
-</td>
-<td width="50%" valign="top">
+**03 — Mobile & Programming**
 
-<h3>02. EPICDRIVE</h3>
+<p>
+<img src="https://skillicons.dev/icons?i=flutter,dart,python,cpp&theme=dark" />
+</p>
 
-<img src="https://placehold.co/600x300/18181b/FFFFFF?text=EPICDRIVE" width="100%" />
+**04 — Development Tools**
 
-A full-featured car rental booking platform with a modern interface and streamlined booking experience.
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vercel,figma,vscode,linux&theme=dark" />
+</p>
 
-`Next.js` `TypeScript` `Supabase`
+**05 — AI-assisted Development**
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+`Claude Code` &nbsp; `GitHub Copilot` &nbsp; `Cursor` &nbsp; `Google AI Studio` &nbsp; `Hugging Face`
 
-<h3>03. NOOR-E-QURAN</h3>
+---
 
-<img src="https://placehold.co/600x300/172554/FFFFFF?text=NOOR+E+QURAN" width="100%" />
+```text
+04  /  SELECTED ENGINEERING WORK
+```
 
-A bilingual Quran reading and learning platform designed around accessibility and simplicity.
+# Products I've worked on.
 
-`Next.js` `TypeScript` `Tailwind CSS`
+A selection of projects across healthcare, mobility, education and booking systems.
 
-</td>
-<td width="50%" valign="top">
+### 001 — PAKDOCAI
 
-<h3>04. RAHGUZAR</h3>
+**Healthcare / AI / Decision Support**
 
-<img src="https://placehold.co/600x300/14532d/FFFFFF?text=RAHGUZAR" width="100%" />
+An AI-powered medical decision-support application designed to help identify prescription-related risks and reduce prescribing errors.
 
-A Karachi public transport discovery platform helping people understand routes and navigate the city.
+`Flutter` `Dart` `Python` `FastAPI`
 
-`Next.js` `TypeScript` `Framer Motion`
+---
 
-</td>
-</tr>
-</table>
+### 002 — EPICDRIVE
+
+**Mobility / Booking / Web Application**
+
+A full-featured car rental booking platform designed around a streamlined reservation experience and modern interface architecture.
+
+`Next.js` `TypeScript` `Tailwind CSS` `Supabase`
+
+---
+
+### 003 — NOOR-E-QURAN
+
+**Education / Digital Platform**
+
+A bilingual Quran reading and learning platform supporting Arabic and English, with an emphasis on accessibility and simplicity.
+
+`Next.js` `TypeScript` `Tailwind CSS` `Supabase`
+
+---
+
+### 004 — RAHGUZAR
+
+**Urban Mobility / Public Transportation**
+
+A public transportation discovery and route-guidance platform focused on Karachi. Designed to make navigating the city's public transport ecosystem easier.
+
+`Next.js` `TypeScript` `Tailwind CSS` `Framer Motion`
+
+---
+
+### 005 — GOVERNMENT OF PAKISTAN
+
+**Web Design / Interface Development**
+
+An unofficial Government of Pakistan website concept exploring a modern government-facing digital interface.
+
+`Next.js` `TypeScript` `Tailwind CSS` `Framer Motion`
 
 <div align="center">
 
-**[EXPLORE ALL PROJECTS ↗](https://smrehman.vercel.app/projects)**
+[EXPLORE THE PROJECT PORTFOLIO ↗](https://smrehman.vercel.app/projects)
 
 </div>
 
 ---
 
-## 05 / PROFESSIONAL JOURNEY
+```text
+05  /  PROFESSIONAL EXPERIENCE
+```
 
-<table>
-<tr>
-<td valign="top" width="120px">
+# Building beyond the code.
 
-**2025 — NOW**
+### ZEX SOFTWARE
 
-</td>
-<td>
+**Founder** · January 2025 — Present
 
-### Founder · ZEX Software
+Founded a software development venture focused on building digital products, modern web applications and technology-driven solutions.
 
-Founded a software development company focused on building digital products, modern web applications and technology-driven solutions.
+### INDEPENDENT DEVELOPMENT
 
-</td>
-</tr>
-<tr>
-<td valign="top">
+**Freelance Frontend Developer** · October 2022 — Present
 
-**2022 — NOW**
-
-</td>
-<td>
-
-### Freelance Frontend Developer
-
-Working on responsive websites, landing pages and web applications for digital products and client projects.
-
-</td>
-</tr>
-</table>
+Working remotely on responsive websites, landing pages and web applications, using modern frontend technologies and contemporary development practices.
 
 ---
 
-## 06 / EDUCATION & COMMUNITY
+```text
+06  /  EDUCATION & COMMUNITY
+```
 
-**Education**
+# Continuous development.
 
-- BS Computer Science — Hamdard University Karachi `2026 – Present`
-- Agentic AI Engineering — PIAIC `2023 – 2025`
-- Intermediate in Computer Science — BIEK `2024 – 2026`
-- Matriculation in Science — BSEK `2022 – 2024`
+**Academic background**
 
-**Developer Community**
+| Qualification | Institution | Period |
+|:--|:--|:--|
+| BS Computer Science | Hamdard University Karachi | 2026 – Present |
+| Agentic AI Engineering | PIAIC | 2023 – 2025 |
+| Intermediate in Computer Science | BIEK | 2024 – 2026 |
+| Matriculation in Science | BSEK | 2022 – 2024 |
+
+**Developer communities**
 
 - Google Developer Group (GDG) Kolachi
 - Google Developer Group (GDG) Live Pakistan
@@ -239,33 +216,46 @@ Member since December 2025.
 
 ---
 
-## 07 / GITHUB ACTIVITY
+```text
+07  /  GITHUB TELEMETRY
+```
+
+# Development activity.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=syedminamurrehman&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=A1A1AA&icon_color=818CF8&ring_color=818CF8" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=syedminamurrehman&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=A1A1AA" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=syedminamurrehman&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=9CA3AF&icon_color=FFFFFF" />
 
-<br/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=syedminamurrehman&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=9CA3AF" />
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=syedminamurrehman&hide_border=true&background=0D1117&stroke=30363D&ring=818CF8&fire=818CF8&currStreakLabel=FFFFFF&sideLabels=A1A1AA&dates=71717A" />
+<br/><br/>
+
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=syedminamurrehman&hide_border=true&background=0D1117&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=9CA3AF&dates=6B7280" />
 
 </div>
 
 ---
 
+```text
+08  /  CONNECT
+```
+
+# Have something worth building?
+
+I'm interested in meaningful projects, engineering collaborations and opportunities to build useful digital products.
+
+If you're working on something ambitious, let's connect.
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:27272a,100:09090b&height=120&section=footer" width="100%" />
-
-### HAVE AN IDEA? LET'S ENGINEER IT.
-
-Building something ambitious? Let's talk about it.
-
-**[PORTFOLIO](https://smrehman.vercel.app)** &nbsp;·&nbsp; **[CONTACT](https://smrehman.vercel.app/contact)** &nbsp;·&nbsp; **[LINKEDIN](https://www.linkedin.com/in/syedminamurrehman)**
+[<img src="https://img.shields.io/badge/WEBSITE-FFFFFF?style=for-the-badge&logo=vercel&logoColor=000000" />](https://smrehman.vercel.app)
+[<img src="https://img.shields.io/badge/LINKEDIN-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=000000" />](https://www.linkedin.com/in/syedminamurrehman)
+[<img src="https://img.shields.io/badge/EMAIL-FFFFFF?style=for-the-badge&logo=gmail&logoColor=000000" />](mailto:syedminamurrehman@gmail.com)
 
 <br/>
 
-<sub>© 2026 Syed Minam Ur Rehman · Designed with intention. Developed with precision.</sub>
+<sub>SYED MINAM UR REHMAN / © 2026</sub>
+
+<sub>ENGINEERED WITH INTENTION. BUILT WITH PRECISION.</sub>
 
 </div>
